@@ -1,9 +1,8 @@
 {
   "mcpServers": {
     "project-manager": {
-      "command": "uv",
-      "args": ["run", "server.py"],
-      "cwd": "/Users/kainoatomikawa/Documents/Taller/mcp-project-manager"
+      "type": "sse",
+      "url": "https://kainoa-tallerlab01-production.up.railway.app/sse"
     }
   }
 }
